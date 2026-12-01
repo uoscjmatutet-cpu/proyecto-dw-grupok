@@ -2,34 +2,24 @@
 <html lang="es">
 
 <head>
-    <title>Centros Educativos y Transparencia | DME Campamento No. 2</title>
+    <title>Centros Educativos | DME Campamento No. 2</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/grid.css" />
     <script src="javascript/script.js"></script>
 </head>
 
 <body>
-    <!-- BARRA SUPERIOR -->
     <div class="top-bar">
         <span>Campamento, Olancho · Honduras</span>
         <a href="mailto:flory.zuniga@se.gob.hn">flory.zuniga@se.gob.hn</a>
     </div>
 
-    <!-- HEADER INSTITUCIONAL -->
     <header>
         <div class="brand-section">
-            <div class="hmb-button">
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-            <div class="dme-logo-box">
-                DME
-                <span>02</span>
-            </div>
+            <div class="hmb-button"><div></div><div></div><div></div></div>
+            <div class="dme-logo-box">DME<span>02</span></div>
             <div>
                 <h1>Dirección Municipal de Educación No. 2</h1>
                 <p>Campamento, Olancho, Honduras</p>
@@ -38,43 +28,29 @@
         <nav class="hidden">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="index.html#quienes-somos">Quiénes somos</a></li>
-                <li><a href="index.html#organizacion">Organización</a></li>
+                <li><a href="quienes-somos.html">Quiénes somos</a></li>
+                <li><a href="padres.html">Padres y estudiantes</a></li>
+                <li><a href="docentes.html">Docentes</a></li>
                 <li><a href="centros.html" class="active">Centros educativos</a></li>
-                <li><a href="centros.html#transparencia">Estadísticas</a></li>
-                <li><a href="comunidad.html#padres">Oferta educativa</a></li>
-                <li><a href="comunidad.html#docentes">Programas</a></li>
-                <li><a href="index.html#noticias">Noticias</a></li>
-                <li><a href="tramites.html">Trámites y Contacto</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="transparencia.html">Transparencia</a></li>
+                <li><a href="tramites.html">Trámites</a></li>
+                <li><a href="programas.html">Programas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <div class="aviso-strip">
-        RED EDUCATIVA MUNICIPAL · Directorio de Centros Educativos y Portal de Transparencia
+        RED EDUCATIVA MUNICIPAL · Directorio y Buscador de Centros Educativos de Campamento
     </div>
 
     <main>
-        <!-- ENCABEZADO DE SECCIÓN -->
         <section class="container">
-            <div class="hero-banner-box" style="padding: 2rem;">
-                <span class="hero-kicker">DIRECTORIO OFICIAL · CAMPAMENTO, OLANCHO</span>
-                <h2>Centros Educativos y Rendición de Cuentas</h2>
-                <p>Busca escuelas, jardines de niños e institutos del municipio de Campamento por nombre, comunidad o nivel educativo, y consulta nuestras estadísticas oficiales.</p>
-                <div class="hero-actions">
-                    <a href="#directorio" class="btn-dorado">Buscar Centro Educativo</a>
-                    <a href="#transparencia" class="btn-outline-light">Ver Transparencia y Estadísticas</a>
-                </div>
-            </div>
-        </section>
+            <h2 class="section-title">Directorio de Centros Educativos</h2>
 
-        <!-- 5. CENTROS EDUCATIVOS + BUSCADOR INTERACTIVO -->
-        <section id="directorio" class="container">
-            <h2 class="section-title">Directorio de Centros Educativos de Campamento</h2>
-
-            <!-- Barra de búsqueda conectada a javascript/script.js -->
             <div class="search-bar">
-                <input type="text" id="buscarCentroInput" placeholder="Buscar por nombre del centro, código SACE o comunidad..." />
+                <input type="text" id="buscarCentroInput" placeholder="Buscar por nombre del centro, código SACE o aldea/barrio..." />
                 <select id="filtroNivelSelect">
                     <option value="todos">Todos los niveles educativos</option>
                     <option value="Prebásica">Educación Prebásica</option>
@@ -83,19 +59,18 @@
                 </select>
             </div>
 
-            <!-- Tarjetas de Centros Educativos (con clase .card de clase y .centro-item para filtrar) -->
             <section class="card-holder">
                 <div data-role="card" class="card centro-item" data-nivel="Media">
                     <div data-role="card-header" class="card-header">
                         <img src="https://picsum.photos/id/20/320/200" alt="Instituto Técnico Campamento" />
                     </div>
                     <div data-role="card-body">
-                        <span class="badge gold">Educación Media · Gubernamental</span>
+                        <span class="badge gold">Educación Media</span>
                         <h3>Instituto Gubernamental Técnico Campamento</h3>
                         <p><strong>Código SACE:</strong> 150200045M02</p>
                         <p><strong>Ubicación:</strong> Barrio El Centro, Campamento, Olancho.</p>
                         <p><strong>Oferta:</strong> III Ciclo, BCH y BTP en Informática y Contaduría.</p>
-                        <p><strong>Contacto:</strong> Tel. 2785-4120 · Jornada Matutina y Vespertina</p>
+                        <p><strong>Contacto:</strong> Tel. 2785-4120 · Matutina y Vespertina</p>
                     </div>
                     <div data-role="card-footer">
                         <a href="tramites.html" class="btn-institucional">Solicitar Constancia</a>
@@ -104,10 +79,10 @@
 
                 <div data-role="card" class="card centro-item" data-nivel="Básica">
                     <div data-role="card-header" class="card-header">
-                        <img src="https://picsum.photos/id/24/320/200" alt="Centro de Educación Básica José Trinidad Cabañas" />
+                        <img src="https://picsum.photos/id/24/320/200" alt="CEB José Trinidad Cabañas" />
                     </div>
                     <div data-role="card-body">
-                        <span class="badge">Educación Básica · 1.° a 9.° Grado</span>
+                        <span class="badge">Educación Básica</span>
                         <h3>CEB José Trinidad Cabañas</h3>
                         <p><strong>Código SACE:</strong> 150200012B02</p>
                         <p><strong>Ubicación:</strong> Barrio Abajo, Campamento, Olancho.</p>
@@ -124,11 +99,11 @@
                         <img src="https://picsum.photos/id/180/320/200" alt="Escuela Urbana Mixta Lempira" />
                     </div>
                     <div data-role="card-body">
-                        <span class="badge">Educación Básica · 1.° a 6.° Grado</span>
+                        <span class="badge">Educación Básica</span>
                         <h3>Escuela Urbana Mixta Lempira</h3>
                         <p><strong>Código SACE:</strong> 150200008B01</p>
                         <p><strong>Ubicación:</strong> Barrio El Calvario, Campamento, Olancho.</p>
-                        <p><strong>Oferta:</strong> I y II Ciclo de Educación Básica.</p>
+                        <p><strong>Oferta:</strong> I y II Ciclo (1.° a 6.° Grado).</p>
                         <p><strong>Contacto:</strong> Tel. 2785-4215 · Jornada Matutina</p>
                     </div>
                     <div data-role="card-footer">
@@ -145,20 +120,20 @@
                         <h3>Jardín de Niños República de Honduras</h3>
                         <p><strong>Código SACE:</strong> 150200003P01</p>
                         <p><strong>Ubicación:</strong> Barrio El Centro, frente al Parque Central.</p>
-                        <p><strong>Oferta:</strong> Preparatoria (5 años) y Prekínder (4 años).</p>
+                        <p><strong>Oferta:</strong> Prekínder (4 años) y Preparatoria (5 años).</p>
                         <p><strong>Contacto:</strong> Tel. 2785-4302 · Jornada Matutina</p>
                     </div>
                     <div data-role="card-footer">
-                        <a href="comunidad.html#padres" class="btn-institucional">Requisitos de Matrícula</a>
+                        <a href="padres.html" class="btn-institucional">Requisitos Matrícula</a>
                     </div>
                 </div>
 
                 <div data-role="card" class="card centro-item" data-nivel="Básica">
                     <div data-role="card-header" class="card-header">
-                        <img src="https://picsum.photos/id/201/320/200" alt="CEB Francisco Morazán Aldea La Lima" />
+                        <img src="https://picsum.photos/id/201/320/200" alt="CEB Francisco Morazán" />
                     </div>
                     <div data-role="card-body">
-                        <span class="badge">Educación Básica · Sector Rural</span>
+                        <span class="badge">Educación Básica · Rural</span>
                         <h3>CEB Francisco Morazán</h3>
                         <p><strong>Código SACE:</strong> 150200029B02</p>
                         <p><strong>Ubicación:</strong> Aldea La Lima, Campamento, Olancho.</p>
@@ -172,14 +147,14 @@
 
                 <div data-role="card" class="card centro-item" data-nivel="Media">
                     <div data-role="card-header" class="card-header">
-                        <img src="https://picsum.photos/id/366/320/200" alt="Instituto Polivalente San José" />
+                        <img src="https://picsum.photos/id/366/320/200" alt="Instituto Privado San José" />
                     </div>
                     <div data-role="card-body">
-                        <span class="badge gold">Educación Media · No Gubernamental</span>
+                        <span class="badge gold">Educación Media</span>
                         <h3>Instituto Privado San José de Campamento</h3>
                         <p><strong>Código SACE:</strong> 150200051M01</p>
                         <p><strong>Ubicación:</strong> Salida a Juticalpa, Campamento, Olancho.</p>
-                        <p><strong>Oferta:</strong> Educación Básica Bilingüe y BCH.</p>
+                        <p><strong>Oferta:</strong> Básica Bilingüe y Bachillerato en Ciencias y Humanidades.</p>
                         <p><strong>Contacto:</strong> Tel. 2785-4490 · Jornada Única</p>
                     </div>
                     <div data-role="card-footer">
@@ -188,93 +163,9 @@
                 </div>
             </section>
         </section>
-
-        <!-- 7. TRANSPARENCIA Y ESTADÍSTICAS -->
-        <section id="transparencia" class="bg-light">
-            <div class="container">
-                <h2 class="section-title">Transparencia, Informes y Estadísticas Educativas</h2>
-                <div class="grid">
-                    <!-- Estadísticas de Cobertura -->
-                    <div class="row">
-                        <div class="col-12">
-                            <div class="info-box">
-                                <span class="badge gold">Datos Abiertos SACE · Año Lectivo 2026</span>
-                                <h3>Estadística General del Distrito Educativo No. 2 (Campamento)</h3>
-                                <table class="tabla-institucional">
-                                    <thead>
-                                        <tr>
-                                            <th>Nivel Educativo</th>
-                                            <th>Centros Activos</th>
-                                            <th>Docentes</th>
-                                            <th>Matrícula Consolidada</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>Educación Prebásica (CCEPREB y Jardines)</td>
-                                            <td>18</td>
-                                            <td>24</td>
-                                            <td>612 estudiantes</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Educación Básica (1.° a 9.° Grado)</td>
-                                            <td>34</td>
-                                            <td>148</td>
-                                            <td>3,485 estudiantes</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Educación Media (BCH y BTP)</td>
-                                            <td>4</td>
-                                            <td>62</td>
-                                            <td>1,140 estudiantes</td>
-                                        </tr>
-                                        <tr>
-                                            <td><strong>Total Municipal Campamento</strong></td>
-                                            <td><strong>56 Centros</strong></td>
-                                            <td><strong>234 Docentes</strong></td>
-                                            <td><strong>5,237 Estudiantes</strong></td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Informes y Proyectos -->
-                    <div class="row">
-                        <div class="col-12 col-m-6">
-                            <div class="info-box">
-                                <span class="badge">Rendición de Cuentas</span>
-                                <h3>Informes de Actividades Públicas</h3>
-                                <ul>
-                                    <li><strong>Informe Trimestral de Supervisión Escolar:</strong> Cobertura del 96% de visitas técnico-pedagógicas en centros urbanos y rurales.</li>
-                                    <li><strong>Auditoría Social de Merienda Escolar:</strong> Liquidación de entregas firmadas por Comités de Alimentación Escolar (CAE).</li>
-                                    <li><strong>Certificaciones Emitidas:</strong> Más de 850 expedientes estudiantiles validados en el período 2026.</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="col-12 col-m-6">
-                            <div class="info-box">
-                                <span class="badge gold">Inversión y Mejora</span>
-                                <h3>Proyectos Educativos en Ejecución</h3>
-                                <ul>
-                                    <li><strong>Reparación de Infraestructura Escolar:</strong> Rehabilitación de techos y módulos sanitarios en 6 centros rurales de Campamento.</li>
-                                    <li><strong>Plan Municipal de Lectura y Matemáticas:</strong> Dotación de bibliotecas de aula para primer y segundo ciclo.</li>
-                                    <li><strong>Conectividad y Aulas Tecnológicas:</strong> Equipamiento de laboratorios de informática en institutos de Educación Media.</li>
-                                </ul>
-                                <a href="https://portalunico.iaip.gob.hn" target="_blank" rel="noopener" class="btn-institucional">Ver Portal IAIP Honduras</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
-    <aside class="loader">
-        <div class="spinner">&nbsp;</div>
-    </aside>
+    <aside class="loader"><div class="spinner">&nbsp;</div></aside>
 
     <footer>
         <div>
@@ -292,21 +183,19 @@
             </ul>
         </div>
         <nav>
-            <h4>Secciones</h4>
+            <h4>Accesos Directos</h4>
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="comunidad.html">Padres y Docentes</a></li>
-                <li><a href="centros.html">Centros Educativos</a></li>
-                <li><a href="tramites.html">Trámites y Contacto</a></li>
+                <li><a href="quienes-somos.html">Quiénes somos</a></li>
+                <li><a href="tramites.html">Trámites en línea</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </footer>
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
-            setTimeout(() => {
-                document.querySelector(".loader").classList.add("hidden");
-            }, 500);
+            setTimeout(() => { document.querySelector(".loader").classList.add("hidden"); }, 500);
         });
     </script>
 </body>

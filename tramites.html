@@ -2,10 +2,9 @@
 <html lang="es">
 
 <head>
-    <title>Trámites en Línea y Contacto | DME Campamento No. 2</title>
+    <title>Trámites en Línea | DME Campamento No. 2</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/grid.css" />
     <script src="javascript/script.js"></script>
@@ -13,24 +12,15 @@
 </head>
 
 <body>
-    <!-- BARRA SUPERIOR -->
     <div class="top-bar">
         <span>Campamento, Olancho · Honduras</span>
         <a href="mailto:flory.zuniga@se.gob.hn">flory.zuniga@se.gob.hn</a>
     </div>
 
-    <!-- HEADER INSTITUCIONAL -->
     <header>
         <div class="brand-section">
-            <div class="hmb-button">
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-            <div class="dme-logo-box">
-                DME
-                <span>02</span>
-            </div>
+            <div class="hmb-button"><div></div><div></div><div></div></div>
+            <div class="dme-logo-box">DME<span>02</span></div>
             <div>
                 <h1>Dirección Municipal de Educación No. 2</h1>
                 <p>Campamento, Olancho, Honduras</p>
@@ -39,46 +29,32 @@
         <nav class="hidden">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="index.html#quienes-somos">Quiénes somos</a></li>
-                <li><a href="index.html#organizacion">Organización</a></li>
+                <li><a href="quienes-somos.html">Quiénes somos</a></li>
+                <li><a href="padres.html">Padres y estudiantes</a></li>
+                <li><a href="docentes.html">Docentes</a></li>
                 <li><a href="centros.html">Centros educativos</a></li>
-                <li><a href="centros.html#transparencia">Estadísticas</a></li>
-                <li><a href="comunidad.html#padres">Oferta educativa</a></li>
-                <li><a href="comunidad.html#docentes">Programas</a></li>
-                <li><a href="index.html#noticias">Noticias</a></li>
-                <li><a href="tramites.html" class="active">Trámites y Contacto</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="transparencia.html">Transparencia</a></li>
+                <li><a href="tramites.html" class="active">Trámites</a></li>
+                <li><a href="programas.html">Programas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <div class="aviso-strip">
-        VENTANILLA ÚNICA DIGITAL · Solicitudes en Línea, Seguimiento de Expedientes y Atención Ciudadana
+        VENTANILLA ÚNICA DIGITAL · Solicitud de Constancias, Descarga de Formatos y Seguimiento
     </div>
 
     <main>
-        <!-- ENCABEZADO DE SECCIÓN -->
         <section class="container">
-            <div class="hero-banner-box" style="padding: 2rem;">
-                <span class="hero-kicker">SERVICIOS EN LÍNEA · DME CAMPAMENTO NO. 2</span>
-                <h2>Trámites Administrativos y Contacto Institucional</h2>
-                <p>Registra tu solicitud de constancia o certificación de estudio, consulta el estado de tu expediente y comunícate directamente con nuestras oficinas en Campamento, Olancho.</p>
-                <div class="hero-actions">
-                    <a href="#solicitud" class="btn-dorado">Nueva Solicitud</a>
-                    <a href="#seguimiento" class="btn-outline-light">Consultar Trámite</a>
-                    <a href="#contacto" class="btn-outline-light">Ubicación y Contacto</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 8. TRÁMITES EN LÍNEA (FORMULARIO CON VALIDATOR.JS DE CLASE + SEGUIMIENTO) -->
-        <section id="solicitud" class="container">
             <h2 class="section-title">Trámites en Línea</h2>
             <div class="grid">
                 <div class="row">
                     <!-- Columna Izquierda: Formulario validado por javascript/validator.js -->
                     <div class="col-12 col-m-6 p-4">
                         <h3>Formulario de Solicitud de Trámite</h3>
-                        <p>Completa tus datos para generar un código de atención en Secretaría Municipal:</p>
+                        <p>Completa los datos para generar tu código de seguimiento en Secretaría Municipal:</p>
 
                         <form id="registerForm" action="tramites.html" method="GET" novalidate>
                             <div class="field">
@@ -111,7 +87,7 @@
                             </div>
 
                             <div class="field">
-                                <label for="cmbTramite">Tipo de Trámite a Solicitar:</label>
+                                <label for="cmbTramite">Tipo de Trámite:</label>
                                 <select name="cmbTramite" id="cmbTramite">
                                     <option value="constancia">Constancia de Estudios / Matrícula</option>
                                     <option value="certificacion">Certificación de Notas (SACE)</option>
@@ -133,16 +109,15 @@
                             </div>
                         </form>
 
-                        <!-- Contenedor donde validator.js muestra el código generado -->
                         <div id="resultadoTramite" style="margin-top: 1rem;"></div>
                     </div>
 
-                    <!-- Columna Derecha: Seguimiento y Descarga de Documentos -->
+                    <!-- Columna Derecha: Seguimiento y Descargas -->
                     <div class="col-12 col-m-6 p-4" id="seguimiento">
                         <div class="info-box">
                             <span class="badge gold">Consulta en Tiempo Real</span>
                             <h3>Seguimiento de Solicitudes</h3>
-                            <p>Ingresa el código de seguimiento generado al registrar tu solicitud (Ej. <strong>DME-CMP-202601</strong>):</p>
+                            <p>Ingresa tu código de expediente (Ej. <strong>DME-CMP-202601</strong>):</p>
                             <div class="search-bar" style="margin-bottom: 0.75rem;">
                                 <input type="text" id="txtCodigoConsulta" placeholder="DME-CMP-XXXXXX" />
                                 <button type="button" id="btnConsultarTramite" class="btn-institucional" style="margin-top:0;">Consultar Estado</button>
@@ -152,28 +127,8 @@
 
                         <div class="info-box" id="descargas">
                             <span class="badge">Centro de Descargas</span>
-                            <h3>Documentos y Formatos Oficiales</h3>
-                            <p>Descarga los modelos oficiales listos para imprimir y presentar en ventanilla:</p>
+                            <h3>Descarga de Documentos Oficiales</h3>
+                            <p>Modelos listos para imprimir y presentar en ventanilla:</p>
                             <ul>
-                                <li><a href="data:text/plain;charset=utf-8,DIRECCION%20MUNICIPAL%20DE%20EDUCACION%20NO.%202%20-%20CAMPAMENTO%2C%20OLANCHO%0AFORMATO%20F-01%3A%20SOLICITUD%20DE%20CONSTANCIA%20Y%20CERTIFICACION%20DE%20ESTUDIOS%0A%0ANombre%20del%20Estudiante%3A%20___________________________%0ACentro%20Educativo%3A%20__________________________________%0AGrado%2FCurso%3A%20__________%20A%C3%B1o%20Lectivo%3A%202026" download="Formato_Solicitud_Certificacion_DME02.txt"><strong>Descargar Formato F-01:</strong> Solicitud de Certificación de Estudios</a></li>
-                                <li><a href="data:text/plain;charset=utf-8,DIRECCION%20MUNICIPAL%20DE%20EDUCACION%20NO.%202%20-%20CAMPAMENTO%2C%20OLANCHO%0AFORMATO%20F-02%3A%20AUTORIZACION%20DE%20TRASLADO%20ESTUDIANTIL%0A%0ACentro%20de%20Origen%3A%20__________________________________%0ACentro%20de%20Destino%3A%20_________________________________%0AMotivo%20del%20Traslado%3A%20______________________________" download="Formato_Traslado_Estudiantil_DME02.txt"><strong>Descargar Formato F-02:</strong> Autorización de Traslado Estudiantil</a></li>
-                                <li><a href="data:text/plain;charset=utf-8,DIRECCION%20MUNICIPAL%20DE%20EDUCACION%20NO.%202%20-%20CAMPAMENTO%2C%20OLANCHO%0ACIRCULAR%20DME-02-014%3A%20LINEAMIENTOS%20DE%20CIERRE%20DE%20ANO%20LECTIVO%202026%0A%0ASe%20instruye%20a%20todos%20los%20directores%20validar%20cuadros%20finales%20en%20SACE." download="Circular_DME02_Cierre2026.txt"><strong>Descargar Circular DME-02-014:</strong> Lineamientos de Cierre SACE</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 9. CONTACTO Y UBICACIÓN EN GOOGLE MAPS -->
-        <section id="contacto" class="bg-light">
-            <div class="container">
-                <h2 class="section-title">Contacto y Ubicación Institucional</h2>
-                <div class="grid">
-                    <div class="row">
-                        <div class="col-12 col-m-6">
-                            <div class="info-box">
-                                <span class="badge gold">Atención Presencial y Digital</span>
-                                <h3>Dirección Municipal de Educación No. 2</h3>
-                                <p><strong>Dirección Física:</strong> Barrio El Centro, frente al Parque Central, Municipio de Campamento, Departamento de Olancho, Honduras.</p>
-                                <p><strong>Horario
+                                <li><a href="data:text/plain;charset=utf-8,DIRECCION%20MUNICIPAL%20DE%20EDUCACION%20NO.%202%20-%20CAMPAMENTO%2C%20OLANCHO%0AFORMATO%20F-01%3A%20SOLICITUD%20DE%20CERTIFICACION%20DE%20ESTUDIOS%0A%0ANombre%20del%20Estudiante%3A%20___________________________%0ACentro%20Educativo%3A%20__________________________________%0AGrado%2FCurso%3A%20__________%20A%C3%B1o%20Lectivo%3A%202026" download="Formato_Solicitud_Certificacion_DME02.txt"><strong>Formato F-01:</strong> Solicitud de Certificación de Estudios</a></li>
+                                <li><a href="data:text/plain;charset=utf-8,DIRECCION%20MUNICIPAL%20DE%20EDUCACION%20NO.%202%20-%20CAMPAMENTO%2C%20OLANCHO%0AFORMATO%20F-02%3A%20
