@@ -6,4 +6,4 @@ Integrantes de grupo:
 Oscar José Matute Trochez 0801-2003-04159
 José David Nieto Hernández 0801-2005-17968
 Lenin Humberto Martínez Mejía 1502-2005-00528
-David Alejandro Lopez Izaguirre 0801-2004-13241
+David Alejandro López Izaguirre 0801-2004-13241

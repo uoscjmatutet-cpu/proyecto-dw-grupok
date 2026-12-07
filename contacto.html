@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/grid.css" />
     <script src="javascript/script.js"></script>
-    <script src="javascript/validator.js"></script>
 </head>
 
 <body>
@@ -43,136 +42,118 @@
     </header>
 
     <div class="aviso-strip">
-        ATENCIÓN AL CIUDADANO · Horario de Oficina: Lunes a Viernes de 8:00 a.m. a 4:00 p.m.
+        ATENCIÓN INSTITUCIONAL · Dirección Municipal de Educación No. 2 · Campamento, Olancho
     </div>
 
     <main>
-        <!-- Encabezado de Contacto -->
         <section class="container">
-            <div class="hero-banner-box">
-                <span class="hero-kicker">CANALES DE COMUNICACIÓN INSTITUCIONAL</span>
-                <h2>Contáctanos</h2>
-                <p>Estamos para atender consultas de padres de familia, estudiantes, docentes, directores de centros educativos y público en general del municipio de Campamento, Olancho.</p>
-            </div>
-        </section>
+            <h2 class="section-title">Contacto</h2>
+            <p>Comunícate con la Dirección Municipal de Educación No. 2 para consultas sobre servicios educativos, programas, trámites y atención a la comunidad educativa de Campamento, Olancho.</p>
 
-        <!-- Información de Contacto + Formulario -->
-        <section class="container">
             <div class="grid">
                 <div class="row">
-                    <!-- Columna Izquierda: Datos Institucionales -->
-                    <div class="col-12 col-m-5">
-                        <h2 class="section-title">Información Oficial</h2>
-
+                    <div class="col-12 col-m-6">
                         <div class="info-box">
-                            <span class="badge gold">Dirección Institucional</span>
-                            <h3>Licda. Flory Zúniga</h3>
-                            <p>Directora Municipal de Educación No. 2</p>
-                            <p><strong>Correo oficial:</strong><br />
-                            <a href="mailto:flory.zuniga@se.gob.hn">flory.zuniga@se.gob.hn</a></p>
-                        </div>
-
-                        <div class="info-box">
-                            <span class="badge">Ubicación y Horarios</span>
-                            <h3>Oficina Municipal</h3>
-                            <p><strong>Dirección:</strong> Barrio El Centro, Campamento, Olancho, Honduras.</p>
-                            <p><strong>Horario de atención:</strong><br />Lunes a Viernes: 8:00 a.m. – 4:00 p.m.</p>
-                            <p><strong>Atención digital:</strong><br />Envío de consultas y seguimiento de expedientes en línea las 24 horas.</p>
-                            <a href="https://wa.me/50400000000?text=Hola%20DME%20Campamento%20No.%202,%20necesito%20informaci%C3%B3n" target="_blank" rel="noopener" class="btn-whatsapp">Escribir por WhatsApp</a>
-                        </div>
-
-                        <div class="info-box">
-                            <span class="badge">Enlaces Directos</span>
-                            <h3>¿Buscas un trámite específico?</h3>
-                            <p>Si deseas solicitar constancias de estudio, certificaciones o consultar el estado de un expediente, visita nuestra ventanilla digital.</p>
-                            <a href="tramites.html" class="btn-institucional">Ir a Trámites en Línea</a>
+                            <span class="badge gold">Dirección Municipal</span>
+                            <h3>Dirección Municipal de Educación No. 2</h3>
+                            <p><strong>Ubicación:</strong> Campamento, Olancho, Honduras.</p>
+                            <p><strong>Directora Municipal:</strong> Lic. Flory Suyapa Zúniga</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50499311261">9931-1261</a></p>
+                            <p><strong>Correo institucional:</strong> <a href="mailto:flory.zuniga@se.gob.hn">flory.zuniga@se.gob.hn</a></p>
                         </div>
                     </div>
 
-                    <!-- Columna Derecha: Formulario Validado -->
-                    <div class="col-12 col-m-7">
-                        <h2 class="section-title">Envíanos un Mensaje o Consulta</h2>
-                        <form id="registerForm" novalidate>
-                            <div class="field">
-                                <label for="nombreCompleto">Nombre Completo *</label>
-                                <input type="text" id="nombreCompleto" name="nombreCompleto" placeholder="Ej. Juan Carlos Martínez" required />
-                            </div>
-
-                            <div class="field">
-                                <label for="correoElectronico">Correo Electrónico *</label>
-                                <input type="email" id="correoElectronico" name="correoElectronico"
-                                    placeholder="ejemplo@correo.com"
-                                    pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
-                                    data-error="Ingresa un correo electrónico válido (ej. usuario@dominio.com)."
-                                    required />
-                            </div>
-
-                            <div class="field">
-                                <label for="telefonoContacto">Teléfono / WhatsApp (8 dígitos) *</label>
-                                <input type="tel" id="telefonoContacto" name="telefonoContacto"
-                                    placeholder="Ej. 99887766"
-                                    pattern="^[0-9]{8}$"
-                                    data-error="Ingresa un número telefónico válido de 8 dígitos sin guiones."
-                                    required />
-                            </div>
-
-                            <div class="field">
-                                <label for="tipoUsuario">Perfil del Solicitante</label>
-                                <select id="tipoUsuario" name="tipoUsuario">
-                                    <option value="padre">Padre / Madre de Familia o Encargado</option>
-                                    <option value="estudiante">Estudiante</option>
-                                    <option value="docente">Docente</option>
-                                    <option value="director">Director(a) de Centro Educativo</option>
-                                    <option value="otro">Público en General</option>
-                                </select>
-                            </div>
-
-                            <div class="field">
-                                <label for="asuntoMensaje">Asunto de la Consulta *</label>
-                                <input type="text" id="asuntoMensaje" name="asuntoMensaje" placeholder="Ej. Consulta sobre traslado escolar o soporte SACE" required />
-                            </div>
-
-                            <div class="field">
-                                <label for="detalleMensaje">Mensaje o Detalle *</label>
-                                <textarea id="detalleMensaje" name="detalleMensaje" rows="4" placeholder="Escribe aquí tu consulta, nombre del centro educativo si aplica, y cualquier dato relevante..."></textarea>
-                            </div>
-
-                            <button type="submit">Enviar Consulta</button>
-                        </form>
-
-                        <!-- Contenedor donde validator.js muestra el código generado -->
-                        <div id="resultadoTramite" style="margin-top: 1rem;"></div>
+                    <div class="col-12 col-m-6">
+                        <div class="info-box">
+                            <span class="badge">Canales de atención</span>
+                            <h3>Consultas y servicios</h3>
+                            <p>Para solicitudes de constancias, certificaciones, traslados y otros servicios, utiliza la ventanilla de trámites en línea.</p>
+                            <a href="tramites.html" class="btn-institucional">Ir a Trámites</a>
+                            <p>Para información sobre programas educativos, consulta la sección correspondiente.</p>
+                            <a href="programas.html" class="btn-institucional">Ver Programas</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Preguntas Frecuentes -->
         <section class="bg-light">
             <div class="container">
-                <h2 class="section-title">Preguntas Frecuentes</h2>
-                <div class="grid">
-                    <div class="row">
-                        <div class="col-12 col-m-4">
-                            <div class="info-box">
-                                <h3>¿Dónde se ubica la oficina?</h3>
-                                <p>En el casco urbano de Campamento, departamento de Olancho, atendiendo de lunes a viernes en horario administrativo de 8:00 a.m. a 4:00 p.m.</p>
-                            </div>
-                        </div>
-                        <div class="col-12 col-m-4">
-                            <div class="info-box">
-                                <h3>¿Cuánto tarda una constancia?</h3>
-                                <p>Una vez verificada la documentación en Secretaría Municipal, el tiempo estimado de emisión y firma es de 24 a 48 horas hábiles.</p>
-                            </div>
-                        </div>
-                        <div class="col-12 col-m-4">
-                            <div class="info-box">
-                                <h3>¿Cómo reporto un problema en SACE?</h3>
-                                <p>Los directores de centros educativos pueden enviar el código del centro y la captura del inconveniente al correo oficial o mediante este formulario.</p>
-                            </div>
+                <h2 class="section-title">Directorio del personal</h2>
+                <section class="card-holder">
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge gold">Dirección</span>
+                            <h3>Lic. Flory Suyapa Zúniga</h3>
+                            <p><strong>Cargo:</strong> Directora Municipal de Educación.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50499311261">9931-1261</a></p>
                         </div>
                     </div>
-                </div>
+
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge">PROHECO</span>
+                            <h3>Lic. Bed Dany Mencía</h3>
+                            <p><strong>Cargo:</strong> Asistente Municipal de Educación encargado de PROHECO.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50496933770">9693-3770</a></p>
+                        </div>
+                    </div>
+
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge">Educación Básica</span>
+                            <h3>Lic. Edy Leonel Flores</h3>
+                            <p><strong>Cargo:</strong> Asistente Municipal de Educación encargado de Educación Básica.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50496716553">9671-6553</a></p>
+                        </div>
+                    </div>
+
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge">Educación Media</span>
+                            <h3>Lic. Telma Ondina Alvarenga</h3>
+                            <p><strong>Cargo:</strong> Asistente de Educación Media.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50498983152">9898-3152</a></p>
+                        </div>
+                    </div>
+
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge">Educación Prebásica</span>
+                            <h3>Lic. Dinia Zulema Santos</h3>
+                            <p><strong>Cargo:</strong> Asistente de Educación Prebásica.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50494516022">9451-6022</a></p>
+                        </div>
+                    </div>
+
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge">Redes Educativas</span>
+                            <h3>Lic. Evelin Yojana Salgado</h3>
+                            <p><strong>Cargo:</strong> Coordinadora de Redes Educativas.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50497499075">9749-9075</a></p>
+                        </div>
+                    </div>
+
+                    <div data-role="card" class="card">
+                        <div data-role="card-body">
+                            <span class="badge">Secretaría</span>
+                            <h3>Lic. Rosalía Mejía</h3>
+                            <p><strong>Cargo:</strong> Secretaria.</p>
+                            <p><strong>Teléfono:</strong> <a href="tel:+50497414251">9741-4251</a></p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="info-box">
+                <span class="badge gold">Atención a la comunidad educativa</span>
+                <h3>Solicitudes y consultas</h3>
+                <p>Para consultas sobre matrícula, constancias, certificaciones o programas educativos, comunícate con la Dirección Municipal o utiliza los canales oficiales.</p>
+                <p><strong>Correo institucional:</strong> <a href="mailto:flory.zuniga@se.gob.hn">flory.zuniga@se.gob.hn</a></p>
+                <a href="tramites.html" class="btn-institucional">Ver trámites en línea</a>
             </div>
         </section>
     </main>
@@ -197,9 +178,9 @@
         <nav>
             <h4>Accesos Directos</h4>
             <ul>
+                <li><a href="index.html">Inicio</a></li>
                 <li><a href="quienes-somos.html">Quiénes somos</a></li>
                 <li><a href="centros.html">Centros educativos</a></li>
-                <li><a href="tramites.html">Trámites en línea</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
