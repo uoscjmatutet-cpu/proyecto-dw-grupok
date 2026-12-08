@@ -1,6 +1,6 @@
-# Portales Web Grupo K - Proyecto de Página Web - Dirección Municipal de Educación de Campamento No2.
+# Portales Web Grupo K - Proyecto de Página Web - Dirección Municipal de Educación No2, perteneciente al Municipio de Campamento.
 
-# Objetivo: crear una página web institucional que facilite el acceso a la información, mejore la comunicación y agilice los servicios de la Dirección Distrital de Educación.
+# Objetivo: Crear una página web institucional que facilite el acceso a la información, mejore la comunicación y agilice los servicios de la Dirección Distrital de Educación además, de la facilitación de recursos que los maestros puedan necesitar.
 
 Integrantes de grupo:
 Oscar José Matute Trochez 0801-2003-04159
